@@ -61,7 +61,7 @@ The tests include Streamlit interactions and mocked API contracts. They do not s
 
 ## Project scope and development
 
-Developed with AI coding assistance as an independent portfolio project. The sample calls are fictional; no employer code, customer records or client recordings are included.
+The sample calls are fictional; no employer code, customer records or client recordings are included.
 
 This prototype focuses on evaluation and human review. It does not place calls, update CRM records or automate customer follow-ups. The offline workflow and mocked API contracts are covered by automated tests. Live API validation and a hosted demonstration remain future work.
 
